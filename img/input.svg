@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="inputGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <!-- Keyboard Base -->
+  <rect x="15" y="45" width="55" height="30" rx="4" fill="none" stroke="url(#inputGrad)" stroke-width="3"/>
+  <rect x="20" y="50" width="8" height="5" rx="1" fill="url(#inputGrad)"/>
+  <rect x="31" y="50" width="8" height="5" rx="1" fill="url(#inputGrad)"/>
+  <rect x="42" y="50" width="8" height="5" rx="1" fill="url(#inputGrad)"/>
+  <rect x="53" y="50" width="12" height="5" rx="1" fill="url(#inputGrad)"/>
+  
+  <rect x="20" y="58" width="8" height="5" rx="1" fill="url(#inputGrad)"/>
+  <rect x="31" y="58" width="8" height="5" rx="1" fill="url(#inputGrad)"/>
+  <rect x="42" y="58" width="19" height="5" rx="1" fill="url(#inputGrad)"/>
+  
+  <rect x="20" y="66" width="45" height="5" rx="1" fill="url(#inputGrad)"/>
+
+  <!-- Mouse -->
+  <rect x="75" y="40" width="15" height="28" rx="7.5" fill="none" stroke="url(#inputGrad)" stroke-width="3"/>
+  <line x1="82.5" y1="40" x2="82.5" y2="54" stroke="url(#inputGrad)" stroke-width="2"/>
+  <line x1="75" y1="54" x2="90" y2="54" stroke="url(#inputGrad)" stroke-width="2"/>
+  <circle cx="82.5" cy="47" r="2" fill="url(#inputGrad)"/>
+  <!-- Connection wire -->
+  <path d="M 42.5,45 Q 42.5,35 60,35 Q 77.5,35 77.5,40" fill="none" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="3,3"/>
+</svg>

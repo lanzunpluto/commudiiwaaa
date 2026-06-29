@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หลักการทำงานของคอมพิวเตอร์ | Computer System</title>
+    <meta name="description"
+        content="เรียนรู้เกี่ยวกับระบบคอมพิวเตอร์ ฮาร์ดแวร์ ซอฟต์แวร์ และหลักการทำงานของคอมพิวเตอร์แบบเข้าใจง่าย ผ่านเว็บไซต์ที่ออกแบบทันสมัยและสวยงาม">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-laptop-code"></i>
+                <span>Computer System</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active">หน้าแรก</a></li>
+                <li><a href="#composition" class="nav-link">องค์ประกอบ</a></li>
+                <li><a href="#working-principle" class="nav-link">หลักการทำงาน</a></li>
+                <li><a href="#creator" class="nav-link">ผู้สร้าง</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#working-principle" id="start-learning-btn" class="btn btn-primary"
+                    style="padding: 10px 20px; font-size: 0.95rem;">เริ่มเรียนรู้</a>
+            </div>
+
+            <button class="burger-menu" aria-label="Open menu">
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content scroll-animate fade-up">
+                    <div class="badge">
+                        <i class="fa-solid fa-microchip"></i> เทคโนโลยีสารสนเทศศาสตร์
+                    </div>
+                    <h1>หลักการทำงานของ <span>คอมพิวเตอร์</span></h1>
+                    <p>เรียนรู้การทำงานของระบบคอมพิวเตอร์ ตั้งแต่การรับข้อมูล การประมวลผล หน่วยความจำ และการแสดงผล
+                        ผ่านเว็บไซต์ที่เข้าใจง่ายด้วยภาพประกอบและข้อมูลกระชับ</p>
+                    <div class="hero-buttons">
+                        <a href="#composition" class="btn btn-primary">เริ่มอ่านเนื้อหา</a>
+                        <a href="#working-principle" id="read-more-btn" class="btn btn-secondary">หลักการทำงาน</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper scroll-animate zoom">
+                    <img src="img/hero.png" alt="Computer System Workspace Illustration" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="composition" class="composition">
+        <div class="container">
+            <div class="section-header scroll-animate fade-up">
+                <h2>องค์ประกอบของระบบคอมพิวเตอร์</h2>
+                <p>ระบบคอมพิวเตอร์ประกอบด้วยฮาร์ดแวร์และซอฟต์แวร์ซึ่งทำงานร่วมกัน
+                    เพื่อให้คอมพิวเตอร์สามารถทำงานได้อย่างสมบูรณ์และมีประสิทธิภาพ</p>
+            </div>
+
+            <div class="elements-grid">
+                <div class="element-card scroll-animate fade-left">
+                    <div class="card-icon-box">
+                        <i class="fa-solid fa-memory"></i>
+                    </div>
+                    <h3>Hardware</h3>
+                    <p>อุปกรณ์หรือชิ้นส่วนของคอมพิวเตอร์ที่มีตัวตนและจับต้องได้
+                        ซึ่งทำงานสอดประสานกันเพื่อประมวลผลชุดคำสั่งต่าง ๆ</p>
+                    <ul class="element-features">
+                        <li><i class="fa-solid fa-circle-check"></i> CPU (หน่วยประมวลผลกลาง)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> RAM (หน่วยความจำชั่วคราว)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Keyboard / Mouse (อุปกรณ์นำเข้า)</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Monitor (หน้าจอแสดงผล)</li>
+                    </ul>
+                    <div style="margin-top: 30px; text-align: center;">
+                        <img src="img/hardware.svg" alt="Hardware illustration" style="width: 100px; height: 100px;">
+                    </div>
+                </div>
+
+                <div class="element-card scroll-animate fade-right">
+                    <div class="card-icon-box">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Software</h3>
+                    <p>ชุดคำสั่งหรือโปรแกรมคอมพิวเตอร์ที่ใช้สั่งการให้ฮาร์ดแวร์ทำงานตามวัตถุประสงค์ โดยแบ่งออกเป็น 2
+                        ประเภทหลัก:</p>
+
+                    <div class="software-types"
+                        style="margin-top: 24px; display: flex; flex-direction: column; gap: 20px;">
+                        <div class="software-type-item"
+                            style="border-left: 3px solid var(--accent); padding-left: 16px;">
+                            <h4
+                                style="font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; gap: 8px; color: var(--text-main); margin-bottom: 4px;">
+                                <i class="fa-solid fa-gears" style="color: var(--accent);"></i>
+                                ซอฟต์แวร์ระบบ (System Software)
+                            </h4>
+                            <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.4;">
+                                ทำหน้าที่ควบคุมและจัดการฮาร์ดแวร์ เช่น Windows, macOS, Android, iOS
+                            </p>
+                        </div>
+
+                        <div class="software-type-item" style="border-left: 3px solid #10B981; padding-left: 16px;">
+                            <h4
+                                style="font-size: 1.15rem; font-weight: 600; display: flex; align-items: center; gap: 8px; color: var(--text-main); margin-bottom: 4px;">
+                                <i class="fa-solid fa-laptop-code" style="color: #10B981;"></i>
+                                ซอฟต์แวร์ประยุกต์ (Application Software)
+                            </h4>
+                            <p style="font-size: 0.95rem; color: var(--text-muted); line-height: 1.4;">
+                                โปรแกรมสำหรับทำงานเฉพาะด้าน เช่น MS Office, Google Chrome, Line
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px; text-align: center;">
+                        <img src="img/software.svg" alt="Software illustration" style="width: 100px; height: 100px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="working-principle" class="working-principle">
+        <div class="container">
+            <div class="section-header scroll-animate fade-up">
+                <h2>หลักการทำงานของคอมพิวเตอร์</h2>
+                <p>กระบวนการทำงานหลัก 5 ขั้นตอนที่เป็นพื้นฐานของคอมพิวเตอร์ทุกเครื่องในการจัดการข้อมูลอย่างเป็นระบบ</p>
+            </div>
+
+            <div class="flow-container">
+                <div class="flow-line">
+                    <div class="flow-line-progress"></div>
+                </div>
+
+                <div class="flow-step scroll-animate fade-up">
+                    <div class="flow-badge-box">
+                        <div class="flow-badge">1</div>
+                    </div>
+                    <div class="flow-content">
+                        <div class="flow-details">
+                            <h3>Input <span>การนำข้อมูลเข้า</span></h3>
+                            <p>รับข้อมูลและคำสั่งจากผู้ใช้งานภายนอกเข้าสู่ระบบคอมพิวเตอร์ ผ่านอุปกรณ์ต่าง ๆ เช่น
+                                Keyboard, Mouse, Scanner, หรือ Microphone</p>
+                        </div>
+                        <div class="flow-illustration">
+                            <img src="img/input.svg" alt="Input Graphic">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-step scroll-animate fade-up">
+                    <div class="flow-badge-box">
+                        <div class="flow-badge">2</div>
+                    </div>
+                    <div class="flow-content">
+                        <div class="flow-details">
+                            <h3>Process <span>การประมวลผลข้อมูล</span></h3>
+                            <p>หน่วยประมวลผลกลาง (CPU) คำนวณ เปรียบเทียบ
+                                และประมวลผลข้อมูลตามคำสั่งที่ได้รับมาเพื่อจัดทำเป็นสารสนเทศ</p>
+                        </div>
+                        <div class="flow-illustration">
+                            <img src="img/cpu.svg" alt="CPU Graphic">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-step scroll-animate fade-up">
+                    <div class="flow-badge-box">
+                        <div class="flow-badge">3</div>
+                    </div>
+                    <div class="flow-content">
+                        <div class="flow-details">
+                            <h3>Main Memory <span>หน่วยความจำหลัก</span></h3>
+                            <p>เก็บข้อมูลและชุดคำสั่งชั่วคราวระหว่างที่ CPU กำลังประมวลผล (เช่น RAM)
+                                เพื่อให้เข้าถึงข้อมูลได้อย่างรวดเร็ว</p>
+                        </div>
+                        <div class="flow-illustration">
+                            <img src="img/ram.svg" alt="RAM Graphic">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-step scroll-animate fade-up">
+                    <div class="flow-badge-box">
+                        <div class="flow-badge">4</div>
+                    </div>
+                    <div class="flow-content">
+                        <div class="flow-details">
+                            <h3>Secondary Storage <span>หน่วยความจำสำรอง</span></h3>
+                            <p>บันทึกและจัดเก็บข้อมูลหรือโปรแกรมไว้อย่างถาวร ไม่สูญหายเมื่อปิดเครื่อง เช่น HDD, SSD หรือ
+                                Flash Drive</p>
+                        </div>
+                        <div class="flow-illustration">
+                            <img src="img/hdd.svg" alt="Storage Graphic">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-step scroll-animate fade-up">
+                    <div class="flow-badge-box">
+                        <div class="flow-badge">5</div>
+                    </div>
+                    <div class="flow-content">
+                        <div class="flow-details">
+                            <h3>Output <span>การแสดงผลลัพธ์</span></h3>
+                            <p>แปลงข้อมูลที่ผ่านการประมวลผลแล้วให้อยู่ในรูปแบบที่มนุษย์เข้าใจได้ แล้วแสดงผลผ่านหน้าจอ
+                                Monitor, Printer หรือ ลำโพง Speaker</p>
+                        </div>
+                        <div class="flow-illustration">
+                            <img src="img/output.svg" alt="Output Graphic">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="creator" class="student-section">
+        <div class="container">
+            <div class="section-header scroll-animate fade-up">
+                <h2>ผู้จัดทำรายงานส่งวิชาเทคโนโลยี</h2>
+                <p>ข้อมูลนักเรียนผู้จัดส่งงานในรายวิชาคอมพิวเตอร์และเทคโนโลยี (วิทยาการคำนวณ)</p>
+            </div>
+
+            <div class="student-card scroll-animate zoom">
+                <div class="student-info">
+                    <div class="student-badge-subject">วิชาเทคโนโลยี (วิทยาการคำนวณ)</div>
+                    <h3>นางสาว หนึ่งน้ำทิพย์ วงค์ศักดิ์</h3>
+                    <ul class="student-meta-list">
+                        <li class="student-meta-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span class="label">ระดับชั้น</span>
+                            <span class="value">มัธยมศึกษาปีที่ 4/11</span>
+                        </li>
+                        <li class="student-meta-item">
+                            <i class="fa-solid fa-list-ol"></i>
+                            <span class="label">เลขที่</span>
+                            <span class="value">13</span>
+                        </li>
+                        <li class="student-meta-item">
+                            <i class="fa-solid fa-school"></i>
+                            <span class="label">โรงเรียน</span>
+                            <span class="value">โรงเรียนสีคิ้ว "สวัสดิ์ผดุงวิทยา"</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="student-avatar-box">
+                    <img src="img/profile.jpg" alt="หนึ่งน้ำทิพย์ วงค์ศักดิ์ Profile" class="student-avatar">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span>Computer System Website</span>
+                </div>
+                <div class="footer-creator">
+                    จัดทำโดย <strong>นางสาว หนึ่งน้ำทิพย์ วงค์ศักดิ์</strong>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 Computer System Project. All Rights Reserved.</div>
+                <div>โรงเรียนสีคิ้ว "สวัสดิ์ผดุงวิทยา"</div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content-container">
+            <img class="modal-content" id="modal-img" alt="Zoomed profile">
+            <div id="modal-caption"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
